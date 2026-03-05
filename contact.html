@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina Contact</title>
+</head>
+<body>
+
+    <a href="#main-content">Sari la continut</a>
+
+    <header>
+        <nav aria-label="Navigatie">
+            <ul>
+                <li><a href="index.html">Acasa</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h1>Contacteaza-ne</h1>
+
+        <form action="#" method="post" aria-label="Formular contact">
+            
+            <fieldset>
+                <legend>Date personale</legend>
+                <label for="nume">Nume:</label>
+                <input type="text" id="nume" name="nume" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="tel">Telefon:</label>
+                <input type="tel" id="tel" name="tel">
+            </fieldset>
+
+            <fieldset>
+                <legend>Mesajul tau</legend>
+                <label for="subiect">Subiect:</label>
+                <input type="text" id="subiect" name="subiect" required aria-describedby="hint">
+                <p id="hint">Scrie pe scurt despre ce e vorba.</p>
+
+                <label for="mesaj">Mesaj:</label>
+                <textarea id="mesaj" name="mesaj" required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Cum ai aflat de noi?</legend>
+                <input type="radio" id="r1" name="sursa" value="instagram">
+                <label for="r1">Instagram</label>
+                
+                <input type="radio" id="r2" name="sursa" value="prieteni">
+                <label for="r2">Prieteni</label>
+
+                <input type="radio" id="r3" name="sursa" value="facultate">
+                <label for="r3">Facultate</label>
+            </fieldset>
+
+            <button type="submit">Trimite</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>me- Lab 2</p>
+    </footer>
+
+</body>
+</html>
